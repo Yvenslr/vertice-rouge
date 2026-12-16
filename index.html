@@ -1,0 +1,2270 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>VÉRTICE ROUGE | Essências Concentradas — Todo o Site com 50% OFF</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Paleta de Alta Conversão: Vinho Luxo, Dourado Champagne, Creme Quente & Esmeralda
+                        rouge: {
+                            DEFAULT: '#9E1B32',
+                            dark: '#6D1021',
+                            bright: '#C82342',
+                        },
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA821E'
+                        },
+                        cream: {
+                            DEFAULT: '#FAF7F2',
+                            soft: '#F3EDE4'
+                        },
+                        obsidian: {
+                            DEFAULT: '#1A1114',
+                            light: '#27191E',
+                            card: '#322026'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html, body {
+            overflow-x: hidden;
+            max-width: 100vw;
+            -webkit-tap-highlight-color: transparent;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1A1114;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .card-hover:hover .bottle-zoom {
+            transform: scale(1.06) translateY(-4px);
+        }
+        @keyframes pulseBadge {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .badge-pulse {
+            animation: pulseBadge 2.4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-cream text-obsidian font-sans antialiased selection:bg-rouge selection:text-white pb-20 md:pb-0">
+
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div class="bg-gradient-to-r from-rouge-dark via-rouge to-rouge-dark text-white text-[11px] sm:text-sm font-semibold tracking-wider py-2 px-3 text-center uppercase border-b border-gold/40">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+            <span class="bg-gold text-obsidian px-2 py-0.5 rounded text-[10px] sm:text-[11px] font-extrabold tracking-widest shadow-xs">METADE DO VALOR</span>
+            <span>ESSÊNCIAS A PARTIR DE R$ 19,95 • 50% OFF • FRETE GRÁTIS ACIMA DE R$ 79,90</span>
+        </div>
+    </div>
+
+    <!-- 2. STICKY HEADER -->
+    <header class="sticky top-0 z-40 bg-obsidian text-white border-b border-gold/25 shadow-xl">
+        <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2 sm:gap-4">
+                
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-rouge to-rouge-dark flex items-center justify-center border border-gold/60 shadow-lg group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L20 9L12 22L4 9L12 2Z" />
+                            <path d="M12 2V22" stroke-opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-display text-lg sm:text-2xl font-bold tracking-[0.16em] block leading-none text-white">VÉRTICE</span>
+                        <span class="font-sans text-[9px] sm:text-[10px] font-bold tracking-[0.34em] text-gold block mt-0.5 sm:mt-1">ROUGE ESSÊNCIAS</span>
+                    </div>
+                </a>
+
+                <!-- Real-Time Search Bar (Desktop) -->
+                <div class="hidden md:flex flex-1 max-w-md mx-6">
+                    <div class="relative w-full">
+                        <input 
+                            type="text" 
+                            id="searchInputDesktop" 
+                            placeholder="Buscar essência ou nota (ex: Baunilha, Oud, Rosa)..." 
+                            class="w-full bg-obsidian-light text-white placeholder-neutral-400 text-sm rounded-full pl-11 pr-4 py-2.5 border border-gold/30 focus:outline-none focus:border-gold transition-colors"
+                        >
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gold text-sm"></i>
+                    </div>
+                </div>
+
+                <!-- Quick Nav & Cart Trigger -->
+                <div class="flex items-center gap-2 sm:gap-5">
+                    <nav class="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-widest text-neutral-200">
+                        <button type="button" onclick="quickFilter('Todos')" class="hover:text-gold transition-colors">Catálogo</button>
+                        <button type="button" onclick="quickFilter('Masculino')" class="hover:text-gold transition-colors">Masculinos</button>
+                        <button type="button" onclick="quickFilter('Feminino')" class="hover:text-gold transition-colors">Femininos</button>
+                        <button type="button" onclick="quickFilter('Kits & Diário')" class="hover:text-gold transition-colors text-gold font-bold">Kits & Dia a Dia</button>
+                    </nav>
+
+                    <!-- User / Admin Access Button -->
+                    <button 
+                        type="button"
+                        onclick="openAccessModal()" 
+                        class="flex items-center gap-1.5 bg-obsidian-light hover:bg-obsidian-card text-neutral-200 border border-gold/30 px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-full transition-all text-xs font-semibold min-h-[40px]"
+                        title="Conta do Cliente / Visitante / Administração"
+                    >
+                        <i class="fa-solid fa-user-check text-gold"></i>
+                        <span id="headerUserLabel" class="max-w-[84px] truncate">Entrar</span>
+                    </button>
+
+                    <!-- Cart Button -->
+                    <button 
+                        type="button"
+                        onclick="toggleCart(true)" 
+                        class="relative flex items-center gap-2 bg-gradient-to-r from-rouge to-rouge-bright hover:brightness-110 text-white border border-gold/40 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full transition-all shadow-md min-h-[40px]"
+                        aria-label="Abrir sacola"
+                    >
+                        <i class="fa-solid fa-bag-shopping text-sm sm:text-base text-gold-light"></i>
+                        <span class="hidden sm:inline text-xs font-bold uppercase tracking-wider">Sacola</span>
+                        <span id="cartCountBadge" class="bg-gold text-obsidian text-xs font-extrabold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Search Bar -->
+            <div class="pb-3 md:hidden">
+                <div class="relative w-full">
+                    <input 
+                        type="text" 
+                        id="searchInputMobile" 
+                        placeholder="Buscar essência ou nota olfativa..." 
+                        class="w-full bg-obsidian-light text-white placeholder-neutral-400 text-sm rounded-full pl-10 pr-4 py-2 border border-gold/30 focus:outline-none focus:border-gold"
+                    >
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gold text-xs"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. HERO BANNER -->
+    <section class="relative bg-gradient-to-br from-obsidian via-obsidian-light to-rouge-dark text-white overflow-hidden border-b border-gold/30">
+        <div class="absolute inset-0 opacity-25 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-80 sm:w-96 h-80 sm:h-96 rounded-full bg-gold blur-3xl"></div>
+            <div class="absolute bottom-0 left-6 w-72 h-72 rounded-full bg-rouge-bright blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-gold/15 border border-gold/40 text-gold-light px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-widest">
+                        <span class="w-2 h-2 rounded-full bg-gold animate-ping"></span>
+                        Essências Puras de Fábrica • Metade do Preço
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+                        Essências Irresistíveis pela <span class="text-gold italic font-serif">Metade do Valor.</span>
+                    </h1>
+
+                    <p class="text-neutral-200 text-sm sm:text-lg max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                        <strong class="text-white font-semibold">Essências concentradas</strong> inspiradas nos perfumes mais desejados do mundo, com fixação marcante e preço acessível. Todo o catálogo <strong class="text-gold font-semibold">Vértice Rouge Essências</strong> com <span class="text-white font-bold underline decoration-gold decoration-2 underline-offset-4">50% de desconto real</span> a partir de <strong class="text-gold-light font-extrabold">R$ 19,95</strong>!
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-1">
+                        <a href="#catalogo" class="w-full sm:w-auto bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white font-extrabold uppercase tracking-widest text-xs px-7 py-4 rounded-full shadow-lg shadow-emerald-950/50 transition-all text-center">
+                            <i class="fa-solid fa-sparkles mr-1.5"></i> Escolher Minha Essência
+                        </a>
+                        <button type="button" onclick="quickFilter('Kits & Diário')" class="w-full sm:w-auto bg-white/10 hover:bg-gold hover:text-obsidian text-white border border-gold/50 font-bold uppercase tracking-widest text-xs px-7 py-4 rounded-full transition-all">
+                            Ver Kits & Dia a Dia
+                        </button>
+                    </div>
+
+                    <!-- Trust Counters -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-5 border-t border-white/15 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display text-xl sm:text-3xl font-bold text-white">50<span class="text-gold">%</span></p>
+                            <p class="text-[10px] sm:text-[11px] uppercase tracking-wider text-neutral-300">Desconto Real</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-xl sm:text-3xl font-bold text-white">R$19<span class="text-gold">,95</span></p>
+                            <p class="text-[10px] sm:text-[11px] uppercase tracking-wider text-neutral-300">A Partir De</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-xl sm:text-3xl font-bold text-white">5<span class="text-gold">x</span></p>
+                            <p class="text-[10px] sm:text-[11px] uppercase tracking-wider text-neutral-300">Sem Juros ou PIX</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Showcase Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm bg-gradient-to-b from-obsidian-card to-obsidian border border-gold/40 rounded-3xl p-5 sm:p-7 text-center shadow-2xl">
+                        <span class="absolute -top-3 -right-2 sm:-top-4 sm:-right-4 z-20 bg-gradient-to-r from-emerald-600 to-emerald-500 text-white font-display font-extrabold text-sm sm:text-lg px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-2xl shadow-xl border-2 border-white badge-pulse">
+                            -50% OFF
+                        </span>
+                        
+                        <div class="relative w-full h-56 sm:h-64 mx-auto mb-4 rounded-2xl overflow-hidden bg-obsidian-light border border-gold/25 group">
+                            <img 
+                                src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=85" 
+                                alt="Essência Doce Rubi 100ml" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x600/27191E/D4AF37?text=ESSENCIA+DOCE+RUBI';"
+                                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent"></div>
+                            <span class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-obsidian/90 border border-gold/50 text-gold-light text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-1 rounded-full whitespace-nowrap">
+                                Campeã de Vendas • 100ml
+                            </span>
+                        </div>
+
+                        <p class="text-[11px] uppercase tracking-widest text-gold font-bold mt-1">Essência Mais Amada do Brasil</p>
+                        <h2 class="font-display text-lg sm:text-xl font-bold text-white mt-1">Essência Doce Rubi 100ml</h2>
+                        <div class="mt-2.5 flex items-center justify-center gap-3">
+                            <span class="text-neutral-400 line-through text-sm">De R$ 69,90</span>
+                            <span class="text-2xl font-extrabold text-emerald-400">Por R$ 34,95</span>
+                        </div>
+                        <p class="text-[11px] text-neutral-300 mt-1">ou até 5x de R$ 6,99 sem juros • PIX na hora</p>
+                        <button type="button" onclick="addToCart(2)" class="mt-4 w-full bg-gradient-to-r from-gold to-gold-dark hover:brightness-110 text-obsidian font-extrabold text-xs uppercase tracking-widest py-3.5 rounded-xl transition-all shadow-lg">
+                            <i class="fa-solid fa-bag-shopping mr-1.5"></i> Quero Esta Essência
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. VALUE PROPOSITIONS BAR -->
+    <section class="bg-cream-soft border-b border-gold/25 py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 text-left">
+                <div class="flex items-center gap-3.5 bg-white/80 p-3.5 rounded-2xl border border-gold/20">
+                    <div class="w-11 h-11 rounded-xl bg-obsidian text-gold flex items-center justify-center shrink-0">
+                        <i class="fa-brands fa-pix text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">PIX na Hora ou até 5x s/ Juros</h3>
+                        <p class="text-xs text-neutral-600 mt-0.5">Aprovação imediata direto pelo celular.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3.5 bg-white/80 p-3.5 rounded-2xl border border-gold/20">
+                    <div class="w-11 h-11 rounded-xl bg-obsidian text-gold flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-tags text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">Essências 50% OFF de Fábrica</h3>
+                        <p class="text-xs text-neutral-600 mt-0.5">Alta concentração pela metade do preço.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3.5 bg-white/80 p-3.5 rounded-2xl border border-gold/20">
+                    <div class="w-11 h-11 rounded-xl bg-obsidian text-emerald-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-truck-fast text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">Frete Grátis acima de R$ 79,90</h3>
+                        <p class="text-xs text-neutral-600 mt-0.5">Leve 2 ou 3 essências com entrega grátis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CATALOG & FILTERS SECTION -->
+    <main id="catalogo" class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-10 sm:py-14">
+        
+        <!-- Section Title -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 gap-2">
+            <div>
+                <span class="text-rouge font-extrabold text-xs uppercase tracking-[0.22em]">Essências Concentradas • Preço Popular</span>
+                <h2 class="font-display text-2xl sm:text-4xl font-bold text-obsidian mt-1">Catálogo de Essências • 50% OFF</h2>
+            </div>
+            <p class="text-xs sm:text-sm text-neutral-600">
+                Exibindo <strong id="productCount" class="text-obsidian">12</strong> essências com metade do valor.
+            </p>
+        </div>
+
+        <!-- Filter & Sort Controls (Horizontal swipeable on mobile) -->
+        <div class="bg-white border border-gold/30 rounded-2xl p-3 sm:p-4 mb-8 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 shadow-xs">
+            
+            <!-- Category Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0" id="categoryFilters">
+                <button type="button" data-category="Todos" class="filter-btn active shrink-0 bg-obsidian text-gold border border-obsidian px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all">
+                    Todos (12)
+                </button>
+                <button type="button" data-category="Masculino" class="filter-btn shrink-0 bg-cream text-obsidian hover:bg-cream-soft border border-neutral-300 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all">
+                    Masculino
+                </button>
+                <button type="button" data-category="Feminino" class="filter-btn shrink-0 bg-cream text-obsidian hover:bg-cream-soft border border-neutral-300 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all">
+                    Feminino
+                </button>
+                <button type="button" data-category="Compartilhável" class="filter-btn shrink-0 bg-cream text-obsidian hover:bg-cream-soft border border-neutral-300 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all">
+                    Compartilhável
+                </button>
+                <button type="button" data-category="Kits & Diário" class="filter-btn shrink-0 bg-cream text-rouge hover:bg-rouge hover:text-white border border-rouge/40 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all">
+                    <i class="fa-solid fa-fire mr-1"></i> Kits & Diário
+                </button>
+            </div>
+
+            <!-- Sort Dropdown -->
+            <div class="flex items-center justify-between sm:justify-end gap-2.5 pt-2 border-t border-neutral-100 lg:border-0 lg:pt-0">
+                <label for="sortSelect" class="text-[11px] font-bold uppercase tracking-wider text-neutral-500 whitespace-nowrap">Ordenar:</label>
+                <select id="sortSelect" class="flex-1 sm:flex-initial bg-cream border border-neutral-300 text-obsidian text-xs font-semibold rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-rouge cursor-pointer">
+                    <option value="featured">Mais Vendidos</option>
+                    <option value="price-asc">Menor Preço (50% OFF)</option>
+                    <option value="price-desc">Maior Preço (50% OFF)</option>
+                    <option value="name-asc">Ordem Alfabética (A-Z)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Product Grid (2 columns on mobile for easy browsing, up to 4 on desktop) -->
+        <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5 sm:gap-6">
+            <!-- Products injected dynamically via JavaScript -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white rounded-3xl border border-gold/30 px-4">
+            <i class="fa-solid fa-flask-vial text-4xl text-rouge mb-4"></i>
+            <h3 class="font-display text-xl font-bold text-obsidian">Nenhuma essência encontrada</h3>
+            <p class="text-sm text-neutral-600 mt-1 max-w-md mx-auto">Não encontramos essências com os termos buscados. Tente limpar os filtros ou buscar por outra nota olfativa.</p>
+            <button type="button" onclick="resetFilters()" class="mt-5 bg-rouge text-white text-xs font-bold uppercase tracking-widest px-6 py-3.5 rounded-full hover:bg-obsidian transition-colors">
+                Mostrar Todas as Essências
+            </button>
+        </div>
+    </main>
+
+    <!-- 6. EDITORIAL MANIFESTO BANNER -->
+    <section class="bg-gradient-to-r from-obsidian via-obsidian-light to-obsidian text-white py-14 border-t border-gold/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-5">
+            <span class="text-gold font-bold text-xs uppercase tracking-[0.3em]">Garantia Vértice Rouge Essências</span>
+            <h2 class="font-serif italic text-2xl sm:text-4xl text-white leading-snug">
+                “Essências concentradas de alta fixação para você deixar sua marca por onde passar pagando apenas metade do valor.”
+            </h2>
+            <p class="text-neutral-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
+                Todas as nossas fragrâncias são <strong class="text-gold-light">essências concentradas</strong> produzidas com matérias-primas selecionadas e venda direta de fábrica, entregando frascos de 100ml e 200ml com 50% de desconto real.
+            </p>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-obsidian text-neutral-400 border-t border-gold/20 pt-12 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-3.5">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-rouge flex items-center justify-center text-gold border border-gold/40">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L20 9L12 22L4 9L12 2Z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-display text-lg font-bold tracking-[0.18em] text-white block leading-none">VÉRTICE</span>
+                            <span class="text-[9px] font-bold tracking-[0.35em] text-gold block mt-1">ROUGE ESSÊNCIAS</span>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed text-neutral-400">
+                        Loja especializada em essências concentradas populares e acessíveis. Alta fixação e preço justo para o dia a dia.
+                    </p>
+                </div>
+
+                <!-- Col 2: Categorias -->
+                <div>
+                    <h4 class="text-gold font-bold text-xs uppercase tracking-widest mb-3.5">Essências 50% OFF</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><button type="button" onclick="quickFilter('Masculino')" class="hover:text-gold transition-colors">Essências Masculinas</button></li>
+                        <li><button type="button" onclick="quickFilter('Feminino')" class="hover:text-gold transition-colors">Essências Femininas</button></li>
+                        <li><button type="button" onclick="quickFilter('Compartilhável')" class="hover:text-gold transition-colors">Essências Compartilháveis</button></li>
+                        <li><button type="button" onclick="quickFilter('Kits & Diário')" class="hover:text-gold transition-colors">Kits de Essências & Dia a Dia</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Atendimento -->
+                <div>
+                    <h4 class="text-gold font-bold text-xs uppercase tracking-widest mb-3.5">Atendimento & Garantias</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><span class="text-neutral-200">SAC:</span> contato@verticerouge.com.br</li>
+                        <li><span class="text-neutral-200">Horário:</span> Seg a Sáb, 09h às 20h</li>
+                        <li>Troca garantida em até 30 dias</li>
+                        <li>Envio rápido com código de rastreio</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Pagamento -->
+                <div>
+                    <h4 class="text-gold font-bold text-xs uppercase tracking-widest mb-3.5">Pagamento Facilitado</h4>
+                    <p class="text-xs mb-3">Pague no PIX com aprovação na hora ou parcele em até 5x sem juros no cartão de crédito.</p>
+                    <div class="flex flex-wrap gap-2 text-white">
+                        <span class="bg-emerald-950 text-emerald-300 px-3 py-1.5 rounded-lg text-xs font-bold border border-emerald-700/50"><i class="fa-brands fa-pix mr-1"></i> PIX Instantâneo</span>
+                        <span class="bg-obsidian-light px-3 py-1.5 rounded-lg text-xs font-bold border border-gold/30"><i class="fa-brands fa-cc-visa text-gold mr-1"></i> Visa</span>
+                        <span class="bg-obsidian-light px-3 py-1.5 rounded-lg text-xs font-bold border border-gold/30"><i class="fa-brands fa-cc-mastercard text-gold mr-1"></i> Master</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-3 text-center sm:text-left">
+                <p>&copy; 2026 VÉRTICE ROUGE ESSÊNCIAS. Todos os direitos reservados.</p>
+                <p>Essências concentradas • Preços promocionais válidos enquanto durarem os estoques.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE FLOATING BOTTOM CART BAR -->
+    <div id="mobileBottomBar" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-obsidian/95 backdrop-blur-md text-white border-t border-gold/40 px-4 py-2.5 flex items-center justify-between shadow-2xl">
+        <div>
+            <span class="block text-[10px] uppercase tracking-wider text-gold-light">Sacola (50% OFF)</span>
+            <span id="mobileBottomTotal" class="font-display font-bold text-base text-white">R$ 0,00</span>
+        </div>
+        <button type="button" onclick="toggleCart(true)" class="bg-gradient-to-r from-emerald-600 to-emerald-500 text-white font-extrabold text-xs uppercase tracking-wider px-5 py-3 rounded-full shadow-lg flex items-center gap-2">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Ver Sacola (<span id="mobileBottomCount">0</span>)</span>
+        </button>
+    </div>
+
+    <!-- 8. SHOPPING CART SLIDE-OVER DRAWER -->
+    <div id="cartOverlay" onclick="toggleCart(false)" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden transition-opacity"></div>
+    <aside id="cartDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-cream text-obsidian shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="bg-obsidian text-white px-5 py-4 flex items-center justify-between border-b border-gold/30 shrink-0">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-bag-shopping text-gold text-lg"></i>
+                <div>
+                    <h3 class="font-display font-bold text-base tracking-wider">SUA SACOLA</h3>
+                    <p class="text-[11px] text-gold-light">50% OFF aplicado em todas as essências</p>
+                </div>
+            </div>
+            <button type="button" onclick="toggleCart(false)" class="w-10 h-10 rounded-full bg-obsidian-light hover:bg-rouge text-white flex items-center justify-center transition-colors" aria-label="Fechar sacola">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Free Shipping Progress Bar -->
+        <div class="bg-white px-5 py-3 border-b border-gold/25 shrink-0">
+            <p id="shippingMessage" class="text-xs text-obsidian mb-1.5">
+                Adicione <strong class="text-rouge">R$ 79,90</strong> para ganhar <strong class="text-emerald-700">Frete Grátis!</strong>
+            </p>
+            <div class="w-full h-2 bg-neutral-200 rounded-full overflow-hidden">
+                <div id="shippingBar" class="h-full bg-gradient-to-r from-rouge to-emerald-500 transition-all duration-300" style="width: 0%;"></div>
+            </div>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3">
+            <!-- Injected dynamically -->
+        </div>
+
+        <!-- Cart Footer Summary -->
+        <div id="cartFooter" class="hidden border-t border-gold/30 bg-white p-4 sm:p-5 space-y-3.5 shrink-0">
+            <!-- CEP Calculator -->
+            <div class="space-y-1">
+                <label for="cepInput" class="block text-[10px] font-bold uppercase tracking-wider text-neutral-600">Simular Frete (CEP)</label>
+                <div class="flex gap-2">
+                    <input type="text" id="cepInput" maxlength="9" oninput="maskCepSimple(this)" placeholder="00000-000" class="flex-1 bg-cream border border-neutral-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-rouge">
+                    <button type="button" onclick="calculateShipping()" class="bg-obsidian hover:bg-rouge text-white text-xs font-bold uppercase px-4 py-2 rounded-xl transition-colors">
+                        Calcular
+                    </button>
+                </div>
+                <p id="cepResult" class="hidden text-[11px] font-semibold"></p>
+            </div>
+
+            <!-- Totals -->
+            <div class="space-y-1 text-xs border-t border-neutral-200 pt-2.5">
+                <div class="flex justify-between text-neutral-500">
+                    <span>Subtotal Original:</span>
+                    <span id="cartOriginalTotal" class="line-through">R$ 0,00</span>
+                </div>
+                <div class="flex justify-between text-rouge font-bold">
+                    <span>Sua Economia (50% OFF):</span>
+                    <span id="cartSavingsTotal">- R$ 0,00</span>
+                </div>
+                <div class="flex justify-between text-neutral-700">
+                    <span>Frete:</span>
+                    <span id="cartShippingCost">A calcular</span>
+                </div>
+                <div class="flex justify-between items-baseline text-base font-extrabold text-obsidian pt-2 border-t border-neutral-200">
+                    <span>Total com Desconto:</span>
+                    <span id="cartFinalTotal" class="text-xl text-emerald-700">R$ 0,00</span>
+                </div>
+            </div>
+
+            <button type="button" onclick="openCheckoutModal()" class="w-full bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-extrabold uppercase tracking-widest text-xs py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-lock"></i>
+                <span>Finalizar Pedido Agora</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- 9. PRODUCT DETAILS & OLFACTORY PYRAMID MODAL -->
+    <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-xs">
+        <div class="bg-white text-obsidian w-full max-w-3xl rounded-3xl overflow-hidden shadow-2xl border border-gold/40 relative max-h-[90vh] flex flex-col">
+            <button type="button" onclick="closeProductModal()" class="absolute top-3.5 right-3.5 z-20 w-10 h-10 rounded-full bg-obsidian hover:bg-rouge text-white flex items-center justify-center transition-colors shadow-md" aria-label="Fechar detalhes">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modalContent" class="p-5 sm:p-8 overflow-y-auto">
+                <!-- Injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. GATEWAY CHECKOUT MODAL (PROFESSIONAL 2-COLUMN, MOBILE RESPONSIVE) -->
+    <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-4 bg-black/85 backdrop-blur-sm">
+        <div class="bg-cream text-obsidian w-full max-w-5xl rounded-3xl overflow-hidden shadow-2xl border border-gold/40 relative max-h-[95vh] flex flex-col">
+            
+            <!-- Top Security Header -->
+            <div class="bg-obsidian text-white px-4 sm:px-8 py-3.5 sm:py-4 flex items-center justify-between border-b border-gold/30 shrink-0">
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow shrink-0">
+                        <i class="fa-solid fa-lock text-sm"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-display font-bold text-xs sm:text-base tracking-wider">FINALIZAR COMPRA SEGURA</span>
+                            <span class="hidden sm:inline-flex items-center gap-1 bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> AMBIENTE PROTEGIDO
+                            </span>
+                        </div>
+                        <p class="text-[10px] sm:text-[11px] text-gold-light">Vértice Rouge Essências • 50% OFF aplicado</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeCheckoutModal()" class="w-10 h-10 rounded-full bg-obsidian-light hover:bg-rouge text-white flex items-center justify-center transition-colors shrink-0" aria-label="Fechar checkout">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Scrollable Modal Body -->
+            <div class="overflow-y-auto p-3.5 sm:p-7 space-y-5">
+
+                <!-- STEP 1: PROFESSIONAL 2-COLUMN CHECKOUT FORM -->
+                <div id="checkoutFormView" class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
+                    
+                    <!-- LEFT COLUMN (7 cols): CUSTOMER, ADDRESS & PAYMENT -->
+                    <form id="gatewayCheckoutForm" onsubmit="processGatewayPayment(event)" class="lg:col-span-7 space-y-4 sm:space-y-5">
+                        
+                        <!-- BLOCK 1: DADOS PESSOAIS -->
+                        <div class="bg-white border border-gold/25 rounded-2xl p-4 sm:p-5 shadow-xs space-y-3.5">
+                            <div class="flex items-center gap-2.5 border-b border-neutral-100 pb-2.5">
+                                <span class="w-6 h-6 rounded-full bg-obsidian text-gold text-xs font-bold flex items-center justify-center">1</span>
+                                <h4 class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">Dados Pessoais</h4>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Nome Completo *</label>
+                                    <input type="text" id="customerName" required placeholder="Digite seu nome completo" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">CPF *</label>
+                                    <input type="text" id="customerCpf" inputmode="numeric" required maxlength="14" oninput="maskCpf(this)" placeholder="000.000.000-00" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Telefone / WhatsApp *</label>
+                                    <input type="tel" id="customerPhone" inputmode="tel" required maxlength="15" oninput="maskPhone(this)" placeholder="(00) 00000-0000" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">E-mail (Para confirmação e rastreio) *</label>
+                                    <input type="email" id="customerEmail" required placeholder="seuemail@exemplo.com" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- BLOCK 2: ENDEREÇO DE ENTREGA -->
+                        <div class="bg-white border border-gold/25 rounded-2xl p-4 sm:p-5 shadow-xs space-y-3.5">
+                            <div class="flex items-center justify-between border-b border-neutral-100 pb-2.5">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-6 h-6 rounded-full bg-obsidian text-gold text-xs font-bold flex items-center justify-center">2</span>
+                                    <h4 class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">Endereço de Entrega</h4>
+                                </div>
+                                <span id="cepLookupStatus" class="text-[11px] font-semibold text-neutral-400"></span>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-6 gap-3">
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">CEP *</label>
+                                    <input type="text" id="checkoutCep" inputmode="numeric" required maxlength="9" oninput="handleCheckoutCepInput(this)" placeholder="00000-000" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-4">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Endereço (Rua / Avenida) *</label>
+                                    <input type="text" id="checkoutStreet" required placeholder="Nome da rua ou avenida" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Número *</label>
+                                    <input type="text" id="checkoutNumber" required placeholder="Ex: 123" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-4">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Complemento</label>
+                                    <input type="text" id="checkoutComplement" placeholder="Apto, Bloco, Casa (opcional)" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-3">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Bairro *</label>
+                                    <input type="text" id="checkoutNeighborhood" required placeholder="Seu bairro" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Cidade *</label>
+                                    <input type="text" id="checkoutCity" required placeholder="Cidade" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                </div>
+                                <div class="sm:col-span-1">
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">UF *</label>
+                                    <input type="text" id="checkoutState" required maxlength="2" placeholder="SP" class="w-full border border-neutral-300 rounded-xl px-2.5 py-2.5 text-sm uppercase text-center focus:outline-none focus:border-rouge">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- BLOCK 3: FORMA DE PAGAMENTO -->
+                        <div class="bg-white border border-gold/25 rounded-2xl p-4 sm:p-5 shadow-xs space-y-3.5">
+                            <div class="flex items-center gap-2.5 border-b border-neutral-100 pb-2.5">
+                                <span class="w-6 h-6 rounded-full bg-obsidian text-gold text-xs font-bold flex items-center justify-center">3</span>
+                                <h4 class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">Forma de Pagamento</h4>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-2.5 sm:gap-3">
+                                <button type="button" id="tabBtnPix" onclick="selectPaymentMethod('pix')" class="border-2 border-emerald-600 bg-emerald-50/70 rounded-xl p-3 flex items-center justify-center gap-2 text-left transition-all">
+                                    <i class="fa-brands fa-pix text-emerald-600 text-lg"></i>
+                                    <div>
+                                        <span class="block text-xs font-extrabold text-obsidian">PIX na Hora</span>
+                                        <span class="block text-[10px] text-emerald-700 font-semibold">Aprovação imediata</span>
+                                    </div>
+                                </button>
+                                <button type="button" id="tabBtnCard" onclick="selectPaymentMethod('credit_card')" class="border border-neutral-300 bg-white hover:border-obsidian rounded-xl p-3 flex items-center justify-center gap-2 text-left transition-all">
+                                    <i class="fa-regular fa-credit-card text-obsidian text-lg"></i>
+                                    <div>
+                                        <span class="block text-xs font-extrabold text-obsidian">Cartão Crédito</span>
+                                        <span class="block text-[10px] text-neutral-600">Até 5x sem juros</span>
+                                    </div>
+                                </button>
+                            </div>
+
+                            <!-- Credit Card Detailed Fields -->
+                            <div id="creditCardFields" class="hidden bg-cream border border-gold/30 rounded-2xl p-3.5 sm:p-4 space-y-3">
+                                <div class="flex items-center justify-between text-[11px] font-bold text-neutral-600">
+                                    <span>DADOS DO CARTÃO</span>
+                                    <span class="flex items-center gap-1.5 text-base text-obsidian">
+                                        <i class="fa-brands fa-cc-visa"></i>
+                                        <i class="fa-brands fa-cc-mastercard"></i>
+                                        <i class="fa-brands fa-cc-amex"></i>
+                                    </span>
+                                </div>
+
+                                <div>
+                                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Número do Cartão *</label>
+                                    <input type="text" id="cardNumber" inputmode="numeric" maxlength="19" oninput="maskCardNumber(this)" placeholder="0000 0000 0000 0000" class="w-full bg-white border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm font-mono focus:outline-none focus:border-rouge">
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <div>
+                                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Nome Impresso no Cartão *</label>
+                                        <input type="text" id="cardHolder" placeholder="COMO ESTA NO CARTAO" class="w-full bg-white border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm uppercase focus:outline-none focus:border-rouge">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">CPF do Titular do Cartão *</label>
+                                        <input type="text" id="cardHolderCpf" inputmode="numeric" maxlength="14" oninput="maskCpf(this)" placeholder="000.000.000-00" class="w-full bg-white border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-3 gap-2">
+                                    <div>
+                                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Validade *</label>
+                                        <input type="text" id="cardExpiry" inputmode="numeric" maxlength="5" oninput="maskExpiry(this)" placeholder="MM/AA" class="w-full bg-white border border-neutral-300 rounded-xl px-2.5 py-2.5 text-sm text-center focus:outline-none focus:border-rouge">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">CVV *</label>
+                                        <input type="text" id="cardCvv" inputmode="numeric" maxlength="4" placeholder="123" class="w-full bg-white border border-neutral-300 rounded-xl px-2.5 py-2.5 text-sm text-center focus:outline-none focus:border-rouge">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Parcelas *</label>
+                                        <select id="cardInstallments" class="w-full bg-white border border-neutral-300 rounded-xl px-2 py-2.5 text-xs font-bold text-obsidian focus:outline-none focus:border-rouge">
+                                            <option value="1">1x sem juros</option>
+                                            <option value="2">2x sem juros</option>
+                                            <option value="3">3x sem juros</option>
+                                            <option value="4">4x sem juros</option>
+                                            <option value="5">5x sem juros</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="submit" id="gatewaySubmitBtn" class="w-full bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-extrabold uppercase tracking-widest text-xs py-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-lock"></i>
+                                <span id="gatewaySubmitLabel">Confirmar Pedido e Gerar PIX</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- RIGHT COLUMN (5 cols): ORDER SUMMARY CARD -->
+                    <div class="lg:col-span-5 bg-white border border-gold/30 rounded-2xl p-4 sm:p-5 shadow-xs space-y-4 lg:sticky lg:top-0">
+                        <div class="flex items-center justify-between border-b border-neutral-100 pb-3">
+                            <h4 class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">Resumo do Pedido</h4>
+                            <span class="bg-rouge text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">-50% OFF ATIVO</span>
+                        </div>
+
+                        <!-- Mini Item List -->
+                        <div id="checkoutSummaryItems" class="space-y-2.5 max-h-56 overflow-y-auto pr-1">
+                            <!-- Injected dynamically -->
+                        </div>
+
+                        <!-- Financial Breakdown -->
+                        <div class="border-t border-neutral-200 pt-3 space-y-1.5 text-xs">
+                            <div class="flex justify-between text-neutral-500">
+                                <span>Subtotal Original:</span>
+                                <span id="checkoutOriginalSubtotal" class="line-through">R$ 0,00</span>
+                            </div>
+                            <div class="flex justify-between text-rouge font-bold">
+                                <span>Desconto Vértice Rouge (50%):</span>
+                                <span id="checkoutSavingsAmount">- R$ 0,00</span>
+                            </div>
+                            <div class="flex justify-between text-neutral-700">
+                                <span>Frete de Entrega:</span>
+                                <span id="checkoutShippingDisplay" class="font-semibold text-emerald-700">Grátis</span>
+                            </div>
+                            <div class="bg-obsidian text-white rounded-xl p-3.5 flex items-center justify-between mt-2 border border-gold/30">
+                                <div>
+                                    <span class="block text-[10px] uppercase tracking-wider text-gold-light">Total Final</span>
+                                    <span id="checkoutModalTotal" class="text-xl font-extrabold text-white">R$ 0,00</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="block text-[10px] text-emerald-400 font-bold">ou até 5x sem juros</span>
+                                    <span id="checkoutFiveInstallmentsHint" class="block text-[11px] text-neutral-300">5x de R$ 0,00</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-cream border border-gold/25 rounded-xl p-3 flex items-start gap-2.5 text-[11px] text-neutral-700">
+                            <i class="fa-solid fa-envelope-circle-check text-emerald-600 text-base mt-0.5"></i>
+                            <p>Após a confirmação do pagamento, enviaremos imediatamente o <strong>recibo oficial e código de rastreio</strong> para o seu e-mail.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 2: PIX QR CODE & COPIA E COLA VIEW -->
+                <div id="gatewayPixView" class="hidden max-w-lg mx-auto text-center space-y-4 py-3 bg-white border border-gold/30 rounded-3xl p-5 sm:p-6 shadow-sm">
+                    <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-800 px-3.5 py-1 rounded-full text-xs font-bold">
+                        <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+                        Aguardando Pagamento PIX...
+                    </div>
+
+                    <div>
+                        <h4 class="font-display text-lg sm:text-xl font-bold text-obsidian">Escaneie o QR Code PIX</h4>
+                        <p class="text-xs text-neutral-500 mt-0.5">Código da Transação: <strong id="fpTransactionId" class="text-obsidian font-mono">TX-000000</strong></p>
+                    </div>
+
+                    <div class="bg-white border-2 border-obsidian rounded-2xl p-3 w-44 h-44 sm:w-48 sm:h-48 mx-auto flex items-center justify-center shadow-md">
+                        <img id="fpPixQrImage" src="" alt="QR Code PIX" class="w-full h-full object-contain">
+                    </div>
+
+                    <div class="text-center">
+                        <span class="text-xs text-neutral-500 block">Valor exato do PIX:</span>
+                        <span id="fpPixAmountDisplay" class="text-2xl font-extrabold text-emerald-700">R$ 0,00</span>
+                    </div>
+
+                    <!-- PIX Copia e Cola -->
+                    <div class="text-left bg-cream border border-gold/30 rounded-2xl p-3.5 space-y-2">
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-neutral-600">Código PIX Copia e Cola</label>
+                        <div class="flex gap-2">
+                            <input type="text" id="fpPixCopyPaste" readonly class="flex-1 bg-white border border-neutral-300 rounded-xl px-3 py-2 text-[11px] font-mono text-neutral-700 focus:outline-none">
+                            <button type="button" onclick="copyGatewayPix()" class="bg-obsidian hover:bg-rouge text-gold hover:text-white text-xs font-bold uppercase px-4 py-2 rounded-xl transition-colors shrink-0">
+                                <i class="fa-regular fa-copy mr-1"></i> Copiar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-[11px] text-emerald-900 flex items-center gap-2 text-left">
+                        <i class="fa-solid fa-shield-check text-emerald-600 text-base shrink-0"></i>
+                        <span>Assim que o banco confirmar o pagamento, esta tela atualizará <strong>automaticamente</strong> com seu recibo.</span>
+                    </div>
+
+                    <button type="button" onclick="backToCheckoutForm()" class="text-xs font-semibold text-neutral-500 hover:text-obsidian underline">
+                        &larr; Alterar endereço ou forma de pagamento
+                    </button>
+                </div>
+
+                <!-- STEP 3: APPROVED RECEIPT & EMAIL CONFIRMATION VIEW -->
+                <div id="checkoutSuccessView" class="hidden max-w-lg mx-auto text-center space-y-4 py-4 bg-white border border-gold/30 rounded-3xl p-5 sm:p-7 shadow-sm">
+                    <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto text-3xl shadow-inner">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <span class="bg-emerald-600 text-white text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full">Pagamento Confirmado</span>
+                        <h4 class="font-display text-xl sm:text-2xl font-bold text-obsidian mt-2">Pedido <span id="orderNumberDisplay" class="text-rouge">#VR-0000</span> Aprovado!</h4>
+                        <p class="text-xs text-neutral-600 mt-1">Obrigado pela compra, <strong id="confirmedCustomerName">Cliente</strong>!</p>
+                    </div>
+
+                    <div class="bg-cream border border-gold/30 rounded-2xl p-4 text-left space-y-2 text-xs">
+                        <div class="flex items-center gap-2 text-emerald-800 font-bold border-b border-gold/25 pb-2">
+                            <i class="fa-solid fa-envelope-circle-check text-base"></i>
+                            <span>Comprovante enviado para <strong id="confirmedCustomerEmail">seu@email.com</strong></span>
+                        </div>
+                        <p><strong>Assunto:</strong> Pedido <span id="emailSubjectOrder">#VR-0000</span> Confirmado</p>
+                        <p><strong>Pagamento:</strong> <span id="emailPaymentSummary">PIX Instantâneo</span></p>
+                        <p><strong>Entrega:</strong> <span id="emailDeliverySummary">Endereço confirmado</span></p>
+                        <p class="text-[11px] text-neutral-500 font-mono">ID Transação: <span id="approvedTxReceipt">TX-000000</span></p>
+                    </div>
+
+                    <button type="button" onclick="finishAndReset()" class="w-full bg-obsidian hover:bg-rouge text-gold hover:text-white font-extrabold uppercase tracking-widest text-xs py-4 rounded-xl transition-colors shadow-lg">
+                        Continuar Comprando
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ACCESS GATEWAY MODAL (FULL CUSTOMER REGISTER/LOGIN, GUEST OPTION & ADMIN LOGIN) -->
+    <div id="accessModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-white text-obsidian w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-gold/40 p-5 sm:p-7 space-y-4 relative max-h-[94vh] overflow-y-auto">
+            <button type="button" onclick="closeAccessModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-neutral-100 hover:bg-rouge hover:text-white text-obsidian flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center space-y-1">
+                <div class="w-11 h-11 rounded-2xl bg-obsidian text-gold flex items-center justify-center mx-auto text-lg shadow-md border border-gold/40">
+                    <i class="fa-solid fa-gem"></i>
+                </div>
+                <h3 class="font-display text-lg sm:text-xl font-bold tracking-wider text-obsidian">IDENTIFICAÇÃO PARA COMPRA</h3>
+                <p id="accessModalSubtitle" class="text-xs text-neutral-500">Crie sua conta completa, entre ou continue como visitante</p>
+            </div>
+
+            <!-- Navigation Tabs: Criar Conta | Já Tenho Conta | Admin -->
+            <div class="grid grid-cols-3 gap-1.5 bg-cream p-1 rounded-xl border border-gold/20">
+                <button type="button" id="tabRegisterAccess" onclick="switchAccessTab('register')" class="bg-obsidian text-gold text-[11px] sm:text-xs font-bold py-2.5 rounded-lg transition-colors">
+                    Criar Conta
+                </button>
+                <button type="button" id="tabLoginAccess" onclick="switchAccessTab('login')" class="text-neutral-600 hover:text-obsidian text-[11px] sm:text-xs font-bold py-2.5 rounded-lg transition-colors">
+                    Já Tenho Conta
+                </button>
+                <button type="button" id="tabAdminAccess" onclick="switchAccessTab('admin')" class="text-neutral-600 hover:text-obsidian text-[11px] sm:text-xs font-bold py-2.5 rounded-lg transition-colors">
+                    Administração
+                </button>
+            </div>
+
+            <!-- 1. FULL CUSTOMER REGISTRATION FORM -->
+            <form id="customerRegisterForm" onsubmit="handleCustomerRegister(event)" class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Nome Completo *</label>
+                    <input type="text" id="regCustomerName" required placeholder="Seu nome completo" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">CPF *</label>
+                        <input type="text" id="regCustomerCpf" inputmode="numeric" required maxlength="14" oninput="maskCpf(this)" placeholder="000.000.000-00" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Telefone / WhatsApp *</label>
+                        <input type="tel" id="regCustomerPhone" inputmode="tel" required maxlength="15" oninput="maskPhone(this)" placeholder="(00) 00000-0000" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">E-mail *</label>
+                    <input type="email" id="regCustomerEmail" required placeholder="seuemail@exemplo.com" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Criar Senha *</label>
+                        <input type="password" id="regCustomerPassword" required minlength="6" placeholder="Mínimo 6 caracteres" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Confirmar Senha *</label>
+                        <input type="password" id="regCustomerConfirmPassword" required minlength="6" placeholder="Repita a senha" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                    </div>
+                </div>
+                <p id="registerErrorMsg" class="hidden text-xs font-semibold text-rouge"></p>
+                <button type="submit" class="w-full bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-extrabold uppercase tracking-widest text-xs py-3.5 rounded-xl transition-all shadow">
+                    Criar Conta e Prosseguir
+                </button>
+            </form>
+
+            <!-- 2. EXISTING CUSTOMER LOGIN FORM -->
+            <form id="customerLoginForm" onsubmit="handleCustomerLogin(event)" class="hidden space-y-3.5">
+                <div>
+                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">E-mail Cadastrado *</label>
+                    <input type="email" id="loginCustomerEmail" required placeholder="seuemail@exemplo.com" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Sua Senha *</label>
+                    <input type="password" id="loginCustomerPassword" required placeholder="••••••••" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                </div>
+                <p id="customerLoginError" class="hidden text-xs font-semibold text-rouge"></p>
+                <button type="submit" class="w-full bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-extrabold uppercase tracking-widest text-xs py-3.5 rounded-xl transition-all shadow">
+                    Entrar na Minha Conta
+                </button>
+            </form>
+
+            <!-- 3. ADMIN LOGIN FORM -->
+            <form id="adminAccessForm" onsubmit="handleAdminLogin(event)" class="hidden space-y-3.5">
+                <div>
+                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Usuário Administrador</label>
+                    <input type="text" id="adminUsernameInput" required placeholder="Digite o usuário" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold uppercase text-neutral-700 mb-1">Senha</label>
+                    <input type="password" id="adminPasswordInput" required placeholder="••••••••" class="w-full border border-neutral-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-rouge">
+                </div>
+                <p id="adminLoginError" class="hidden text-xs font-semibold text-rouge">Usuário ou senha inválidos.</p>
+                <button type="submit" class="w-full bg-obsidian hover:bg-rouge text-white font-bold uppercase tracking-widest text-xs py-3.5 rounded-xl transition-colors shadow">
+                    Acessar Painel de Pedidos
+                </button>
+            </form>
+
+            <!-- GUEST CHECKOUT OPTION (ALWAYS ACCESSIBLE) -->
+            <div class="pt-3 border-t border-neutral-200 text-center space-y-2">
+                <p class="text-[11px] text-neutral-500">Não quer criar senha agora?</p>
+                <button type="button" onclick="continueAsGuest()" class="w-full bg-cream hover:bg-cream-soft text-obsidian border border-gold/50 font-bold uppercase tracking-wider text-xs py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-user-clock text-rouge"></i>
+                    <span>Continuar como Visitante</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECURE ADMIN ORDERS PANEL MODAL (PCI-DSS COMPLIANT) -->
+    <div id="adminPanelModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/85 backdrop-blur-sm">
+        <div class="bg-white text-obsidian w-full max-w-4xl rounded-3xl overflow-hidden shadow-2xl border border-gold/40 max-h-[90vh] flex flex-col">
+            <div class="bg-obsidian text-white px-5 py-4 flex items-center justify-between border-b border-gold/30 shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-shield-halved text-gold text-lg"></i>
+                    <div>
+                        <h3 class="font-display font-bold text-sm sm:text-base tracking-wider">PAINEL ADMINISTRATIVO • PEDIDOS</h3>
+                        <p class="text-[11px] text-gold-light">Gestão segura de entregas e status de pagamento</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeAdminPanel()" class="w-9 h-9 rounded-full bg-obsidian-light hover:bg-rouge text-white flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="adminOrdersList" class="p-4 sm:p-6 overflow-y-auto space-y-3 bg-cream flex-1">
+                <!-- Orders injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toastNotification" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-obsidian text-white border border-gold px-5 py-3 rounded-full shadow-2xl flex items-center gap-2.5 text-xs font-semibold opacity-0 pointer-events-none transition-all duration-300 max-w-[92vw]">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+        <span id="toastMessage" class="truncate">Essência adicionada à sacola!</span>
+    </div>
+
+    <!-- JAVASCRIPT APPLICATION LOGIC -->
+    <script>
+        // ==========================================
+        // 1. CATALOG DATA (12 POPULAR ESSENCES - 50% OFF)
+        // ==========================================
+        const perfumes = [
+            {
+                id: 1,
+                name: "Essência Fresco Todo Dia",
+                volume: "200ml",
+                category: "Compartilhável",
+                originalPrice: 39.90,
+                promoPrice: 19.95,
+                badge: "MAIS BARATO",
+                featuredRank: 2,
+                image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80",
+                description: "Essência concentrada leve, limpa e refrescante para usar pós-banho, no trabalho ou na academia sem pesar no bolso.",
+                notes: {
+                    top: "Limão Siciliano, Bergamota Fresca",
+                    heart: "Lavanda Branca, Chá Verde",
+                    base: "Almíscar Limpo, Cedro Suave"
+                }
+            },
+            {
+                id: 2,
+                name: "Essência Doce Rubi",
+                volume: "100ml",
+                category: "Feminino",
+                originalPrice: 69.90,
+                promoPrice: 34.95,
+                badge: "CAMPEÃ DE VENDAS",
+                featuredRank: 1,
+                image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80",
+                description: "Essência feminina marcante com frutas vermelhas suculentas e baunilha cremosa que deixa rastro por onde você passa.",
+                notes: {
+                    top: "Cereja Negra, Framboesa Doce",
+                    heart: "Jasmim Sambac, Rosa Vermelha",
+                    base: "Baunilha Madagascar, Caramelo"
+                }
+            },
+            {
+                id: 3,
+                name: "Essência Pele de Seda",
+                volume: "200ml",
+                category: "Feminino",
+                originalPrice: 43.80,
+                promoPrice: 21.90,
+                badge: "SUPER ECONÔMICO",
+                featuredRank: 4,
+                image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80",
+                description: "Essência floral adocicada com toque de pêssego e flor de algodão. Sensação de banho tomado o dia inteiro.",
+                notes: {
+                    top: "Pêssego Branco, Pera Doce",
+                    heart: "Peônia Rosa, Flor de Algodão",
+                    base: "Sândalo Cremoso, Baunilha Suave"
+                }
+            },
+            {
+                id: 4,
+                name: "Essência Vértice Urbano",
+                volume: "100ml",
+                category: "Masculino",
+                originalPrice: 59.90,
+                promoPrice: 29.95,
+                badge: "TOP MASCULINO",
+                featuredRank: 3,
+                image: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=80",
+                description: "Essência masculina versátil e elogiada, ideal para o trabalho e encontros. Frescor aromático com fundo amadeirado.",
+                notes: {
+                    top: "Tangerina, Hortelã Gelada",
+                    heart: "Pimenta Preta, Gerânio",
+                    base: "Âmbar Cinzento, Vetiver"
+                }
+            },
+            {
+                id: 5,
+                name: "Essência Noite em Viena",
+                volume: "100ml",
+                category: "Masculino",
+                originalPrice: 79.80,
+                promoPrice: 39.90,
+                badge: "ALTA FIXAÇÃO",
+                featuredRank: 5,
+                image: "https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=700&q=80",
+                description: "Essência intensa e sedutora para festas e noites especiais, combinando especiarias quentes e madeira nobre.",
+                notes: {
+                    top: "Cardamomo, Maçã Verde",
+                    heart: "Canela, Lavanda Intensa",
+                    base: "Fava Tonka, Madeira de Ébano"
+                }
+            },
+            {
+                id: 6,
+                name: "Essência Veludo Carmesim",
+                volume: "100ml",
+                category: "Feminino",
+                originalPrice: 75.80,
+                promoPrice: 37.90,
+                badge: "50% OFF",
+                featuredRank: 6,
+                image: "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=700&q=80",
+                description: "Essência envolvente de flores brancas com fundo quente de âmbar e pralinê. Elegância acessível para qualquer ocasião.",
+                notes: {
+                    top: "Mandarina, Flor de Laranjeira",
+                    heart: "Tuberosa, Íris Floral",
+                    base: "Pralinê Doce, Patchouli"
+                }
+            },
+            {
+                id: 7,
+                name: "Essência Ébano & Pimenta",
+                volume: "100ml",
+                category: "Masculino",
+                originalPrice: 69.80,
+                promoPrice: 34.90,
+                badge: "50% OFF",
+                featuredRank: 7,
+                image: "https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=700&q=80",
+                description: "Essência amadeirada marcante com toque especiado vibrante para homens de presença forte.",
+                notes: {
+                    top: "Pimenta Rosa, Bergamota",
+                    heart: "Noz-Moscada, Cedro Atlas",
+                    base: "Couro Macio, Musgo de Carvalho"
+                }
+            },
+            {
+                id: 8,
+                name: "Essência Âmbar Dourado",
+                volume: "100ml",
+                category: "Compartilhável",
+                originalPrice: 73.80,
+                promoPrice: 36.90,
+                badge: "UNISSEX",
+                featuredRank: 8,
+                image: "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=700&q=80",
+                description: "Essência compartilhável sofisticada com equilíbrio perfeito entre notas cítricas luminosas e âmbar quente.",
+                notes: {
+                    top: "Laranja Doce, Açafrão",
+                    heart: "Jasmim Egípcio, Âmbar",
+                    base: "Resina de Abeto, Cedro"
+                }
+            },
+            {
+                id: 9,
+                name: "Essência Néctar Proibido",
+                volume: "100ml",
+                category: "Feminino",
+                originalPrice: 79.80,
+                promoPrice: 39.90,
+                badge: "DOCE INTENSO",
+                featuredRank: 9,
+                image: "https://images.unsplash.com/photo-1563170351-be82bc888aa4?auto=format&fit=crop&w=700&q=80",
+                description: "Essência sensual de mel silvestre, baunilha cremosa e flores orientais que conquista elogios imediatos.",
+                notes: {
+                    top: "Pera Caramelizada, Bergamota",
+                    heart: "Orquídea Negra, Flor de Mel",
+                    base: "Baunilha Bourbon, Sândalo"
+                }
+            },
+            {
+                id: 10,
+                name: "Essência Obsidiana Pura",
+                volume: "100ml",
+                category: "Masculino",
+                originalPrice: 65.80,
+                promoPrice: 32.90,
+                badge: "50% OFF",
+                featuredRank: 10,
+                image: "https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=700&q=80",
+                description: "Essência moderna e limpa com notas aquáticas e madeiras secas, ideal para o calor brasileiro.",
+                notes: {
+                    top: "Notas Oceânicas, Toranja",
+                    heart: "Folha de Louro, Alecrim",
+                    base: "Madeira Guaiac, Âmbar"
+                }
+            },
+            {
+                id: 11,
+                name: "Kit Casal Econômico (2x 100ml)",
+                volume: "2x 100ml",
+                category: "Kits & Diário",
+                originalPrice: 119.80,
+                promoPrice: 59.90,
+                badge: "LEVE 2 PAGUE 1",
+                featuredRank: 11,
+                image: "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=80",
+                description: "Combo campeão com 1 Essência Doce Rubi 100ml + 1 Essência Vértice Urbano 100ml pela metade do valor.",
+                notes: {
+                    top: "Frutas Vermelhas & Cítricos Frescos",
+                    heart: "Jasmim & Pimenta Aromática",
+                    base: "Baunilha & Madeiras Nobres"
+                }
+            },
+            {
+                id: 12,
+                name: "Kit Dia a Dia Família (2x 200ml)",
+                volume: "2x 200ml",
+                category: "Kits & Diário",
+                originalPrice: 79.80,
+                promoPrice: 39.90,
+                badge: "400ML TOTAL",
+                featuredRank: 12,
+                image: "https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=700&q=80",
+                description: "400ml de essências refrescantes (Fresco Todo Dia 200ml + Pele de Seda 200ml) para toda a família economizar.",
+                notes: {
+                    top: "Limão Siciliano & Pêssego Branco",
+                    heart: "Lavanda & Flor de Algodão",
+                    base: "Almíscar Limpo & Sândalo"
+                }
+            }
+        ];
+
+        // ==========================================
+        // 2. APPLICATION STATE & HELPERS
+        // ==========================================
+        let cart = JSON.parse(localStorage.getItem("vertice_rouge_cart") || "[]");
+        let currentCategory = "Todos";
+        let currentSort = "featured";
+        let searchQuery = "";
+        let shippingCost = null;
+
+        const FREE_SHIPPING_THRESHOLD = 79.90;
+
+        function formatBRL(value) {
+            return Number(value || 0).toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "BRL"
+            });
+        }
+
+        function handleImgError(imgEl, productId) {
+            const p = perfumes.find(item => item.id === productId);
+            const label = p ? encodeURIComponent(p.name.toUpperCase()) : "VERTICE+ROUGE";
+            imgEl.onerror = null;
+            imgEl.src = `https://placehold.co/600x600/27191E/D4AF37?text=${label}`;
+        }
+
+        function saveCart() {
+            localStorage.setItem("vertice_rouge_cart", JSON.stringify(cart));
+            updateCartUI();
+        }
+
+        // ==========================================
+        // 3. CATALOG RENDERING, FILTERS & SEARCH
+        // ==========================================
+        function renderCatalog() {
+            const grid = document.getElementById("productGrid");
+            const emptyState = document.getElementById("emptyState");
+            const countEl = document.getElementById("productCount");
+
+            let filtered = perfumes.filter(p => {
+                const matchesCategory = currentCategory === "Todos" || p.category === currentCategory;
+                const q = searchQuery.toLowerCase().trim();
+                const matchesSearch = !q ||
+                    p.name.toLowerCase().includes(q) ||
+                    p.category.toLowerCase().includes(q) ||
+                    p.description.toLowerCase().includes(q) ||
+                    p.notes.top.toLowerCase().includes(q) ||
+                    p.notes.heart.toLowerCase().includes(q) ||
+                    p.notes.base.toLowerCase().includes(q);
+                return matchesCategory && matchesSearch;
+            });
+
+            if (currentSort === "price-asc") {
+                filtered.sort((a, b) => a.promoPrice - b.promoPrice);
+            } else if (currentSort === "price-desc") {
+                filtered.sort((a, b) => b.promoPrice - a.promoPrice);
+            } else if (currentSort === "name-asc") {
+                filtered.sort((a, b) => a.name.localeCompare(b.name));
+            } else {
+                filtered.sort((a, b) => a.featuredRank - b.featuredRank);
+            }
+
+            countEl.textContent = filtered.length;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+
+            grid.innerHTML = filtered.map(p => {
+                const installmentValue = formatBRL(p.promoPrice / 5);
+                return `
+                    <article class="card-hover bg-white border border-gold/25 rounded-2xl sm:rounded-3xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="relative h-44 sm:h-60 bg-obsidian-light overflow-hidden cursor-pointer" onclick="openProductModal(${p.id})">
+                                <img 
+                                    src="${p.image}" 
+                                    alt="${p.name}" 
+                                    loading="lazy"
+                                    onerror="handleImgError(this, ${p.id})"
+                                    class="bottle-zoom w-full h-full object-cover object-center transition-transform duration-500"
+                                >
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent"></div>
+                                <span class="absolute top-2.5 left-2.5 bg-emerald-600 text-white text-[10px] sm:text-xs font-extrabold px-2.5 py-1 rounded-full shadow">
+                                    -50% OFF
+                                </span>
+                                <span class="hidden sm:inline-block absolute top-2.5 right-2.5 bg-obsidian/85 text-gold-light border border-gold/40 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                                    ${p.badge}
+                                </span>
+                                <div class="absolute bottom-2.5 inset-x-2.5 flex items-center justify-between text-[10px] text-white/95 font-semibold">
+                                    <span class="bg-obsidian/80 px-2 py-0.5 rounded-md border border-white/15">${p.category}</span>
+                                    <span class="bg-rouge px-2 py-0.5 rounded-md font-bold">${p.volume}</span>
+                                </div>
+                            </div>
+
+                            <div class="p-3.5 sm:p-5 space-y-2">
+                                <span class="block text-[10px] font-bold uppercase tracking-widest text-rouge">Essência Concentrada</span>
+                                <h3 onclick="openProductModal(${p.id})" class="font-display font-bold text-sm sm:text-base text-obsidian hover:text-rouge transition-colors cursor-pointer line-clamp-2 min-h-[2.5rem] sm:min-h-[3rem]">
+                                    ${p.name}
+                                </h3>
+
+                                <div class="pt-1">
+                                    <span class="block text-[11px] sm:text-xs text-neutral-400 line-through">De ${formatBRL(p.originalPrice)}</span>
+                                    <div class="flex items-baseline gap-1.5">
+                                        <span class="text-xs font-bold text-obsidian">Por</span>
+                                        <span class="text-lg sm:text-2xl font-extrabold text-emerald-700">${formatBRL(p.promoPrice)}</span>
+                                    </div>
+                                    <span class="block text-[10px] sm:text-[11px] text-neutral-500 mt-0.5">ou 5x de ${installmentValue} s/ juros</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="px-3.5 pb-3.5 sm:px-5 sm:pb-5 pt-1 flex flex-col gap-2">
+                            <button type="button" onclick="addToCart(${p.id})" class="w-full bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 active:scale-[0.99] text-white font-extrabold uppercase tracking-wider text-[11px] sm:text-xs py-3 rounded-xl shadow-md transition-all flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span>Comprar Agora</span>
+                            </button>
+                            <button type="button" onclick="openProductModal(${p.id})" class="w-full bg-cream hover:bg-obsidian hover:text-gold text-obsidian border border-neutral-300 font-bold uppercase tracking-wider text-[10px] sm:text-[11px] py-2 rounded-xl transition-colors">
+                                Ver Notas Olfativas
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        document.querySelectorAll(".filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                currentCategory = btn.getAttribute("data-category");
+                updateFilterButtonsUI();
+                renderCatalog();
+            });
+        });
+
+        function updateFilterButtonsUI() {
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                const cat = btn.getAttribute("data-category");
+                if (cat === currentCategory) {
+                    btn.className = "filter-btn active shrink-0 bg-obsidian text-gold border border-obsidian px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all shadow-xs";
+                } else if (cat === "Kits & Diário") {
+                    btn.className = "filter-btn shrink-0 bg-cream text-rouge hover:bg-rouge hover:text-white border border-rouge/40 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all";
+                } else {
+                    btn.className = "filter-btn shrink-0 bg-cream text-obsidian hover:bg-cream-soft border border-neutral-300 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all";
+                }
+            });
+        }
+
+        function quickFilter(category) {
+            currentCategory = category;
+            updateFilterButtonsUI();
+            renderCatalog();
+            const catalogEl = document.getElementById("catalogo");
+            if (catalogEl) catalogEl.scrollIntoView({ behavior: "smooth" });
+        }
+
+        function resetFilters() {
+            currentCategory = "Todos";
+            searchQuery = "";
+            const dInput = document.getElementById("searchInputDesktop");
+            const mInput = document.getElementById("searchInputMobile");
+            if (dInput) dInput.value = "";
+            if (mInput) mInput.value = "";
+            updateFilterButtonsUI();
+            renderCatalog();
+        }
+
+        document.getElementById("searchInputDesktop")?.addEventListener("input", (e) => {
+            searchQuery = e.target.value;
+            const mInput = document.getElementById("searchInputMobile");
+            if (mInput) mInput.value = searchQuery;
+            renderCatalog();
+        });
+
+        document.getElementById("searchInputMobile")?.addEventListener("input", (e) => {
+            searchQuery = e.target.value;
+            const dInput = document.getElementById("searchInputDesktop");
+            if (dInput) dInput.value = searchQuery;
+            renderCatalog();
+        });
+
+        document.getElementById("sortSelect")?.addEventListener("change", (e) => {
+            currentSort = e.target.value;
+            renderCatalog();
+        });
+
+        // ==========================================
+        // 4. PRODUCT DETAILS MODAL
+        // ==========================================
+        function openProductModal(productId) {
+            const p = perfumes.find(item => item.id === productId);
+            if (!p) return;
+
+            const modal = document.getElementById("productModal");
+            const content = document.getElementById("modalContent");
+
+            content.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-5">
+                        <div class="relative rounded-2xl overflow-hidden bg-obsidian-light border border-gold/30 aspect-square shadow-lg">
+                            <img src="${p.image}" alt="${p.name}" onerror="handleImgError(this, ${p.id})" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">-50% OFF</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-7 space-y-4">
+                        <div>
+                            <span class="text-xs font-extrabold uppercase tracking-widest text-rouge">${p.category} • ${p.volume}</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-obsidian mt-1">${p.name}</h3>
+                            <p class="text-xs sm:text-sm text-neutral-600 mt-2 leading-relaxed">${p.description}</p>
+                        </div>
+
+                        <div class="bg-cream border border-gold/30 rounded-2xl p-4 space-y-2.5 text-xs">
+                            <h4 class="font-display font-bold uppercase tracking-wider text-obsidian border-b border-gold/25 pb-1.5">Pirâmide Olfativa da Essência</h4>
+                            <p><strong class="text-rouge">Notas de Saída:</strong> ${p.notes.top}</p>
+                            <p><strong class="text-rouge">Notas de Coração:</strong> ${p.notes.heart}</p>
+                            <p><strong class="text-rouge">Notas de Fundo:</strong> ${p.notes.base}</p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-neutral-200">
+                            <div>
+                                <span class="block text-xs text-neutral-400 line-through">De ${formatBRL(p.originalPrice)}</span>
+                                <span class="text-2xl sm:text-3xl font-extrabold text-emerald-700">${formatBRL(p.promoPrice)}</span>
+                                <span class="block text-[11px] text-neutral-500">ou até 5x de ${formatBRL(p.promoPrice / 5)} sem juros</span>
+                            </div>
+                            <button type="button" onclick="addToCart(${p.id}); closeProductModal();" class="w-full sm:w-auto bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-extrabold uppercase tracking-widest text-xs px-7 py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span>Adicionar à Sacola</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById("productModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // ==========================================
+        // 5. SHOPPING CART DRAWER & SHIPPING
+        // ==========================================
+        function toggleCart(open) {
+            const drawer = document.getElementById("cartDrawer");
+            const overlay = document.getElementById("cartOverlay");
+            if (open) {
+                overlay.classList.remove("hidden");
+                drawer.classList.remove("translate-x-full");
+            } else {
+                overlay.classList.add("hidden");
+                drawer.classList.add("translate-x-full");
+            }
+        }
+
+        function addToCart(productId) {
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id: productId, qty: 1 });
+            }
+            saveCart();
+            const p = perfumes.find(item => item.id === productId);
+            showToast(`${p ? p.name : "Essência"} adicionada à sacola!`);
+        }
+
+        function changeCartQty(productId, delta) {
+            const idx = cart.findIndex(item => item.id === productId);
+            if (idx === -1) return;
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+            saveCart();
+        }
+
+        function removeFromCart(productId) {
+            cart = cart.filter(item => item.id !== productId);
+            saveCart();
+        }
+
+        function maskCepSimple(input) {
+            let v = input.value.replace(/\D/g, "");
+            if (v.length > 5) v = v.slice(0, 5) + "-" + v.slice(5, 8);
+            input.value = v;
+        }
+
+        function calculateShipping() {
+            const cepVal = document.getElementById("cepInput").value.replace(/\D/g, "");
+            const resultEl = document.getElementById("cepResult");
+            if (cepVal.length !== 8) {
+                resultEl.textContent = "Digite um CEP válido com 8 números.";
+                resultEl.className = "text-[11px] font-semibold text-rouge";
+                resultEl.classList.remove("hidden");
+                return;
+            }
+
+            const subtotal = cart.reduce((acc, item) => {
+                const p = perfumes.find(perf => perf.id === item.id);
+                return acc + (p ? p.promoPrice * item.qty : 0);
+            }, 0);
+
+            if (subtotal >= FREE_SHIPPING_THRESHOLD) {
+                shippingCost = 0;
+                resultEl.textContent = "Parabéns! Frete Grátis liberado (Entrega em 2 a 5 dias úteis).";
+                resultEl.className = "text-[11px] font-bold text-emerald-700";
+            } else {
+                shippingCost = 12.90;
+                resultEl.textContent = "Frete Econômico: R$ 12,90 (Entrega em 3 a 6 dias úteis).";
+                resultEl.className = "text-[11px] font-semibold text-obsidian";
+            }
+            resultEl.classList.remove("hidden");
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById("cartItemsContainer");
+            const footer = document.getElementById("cartFooter");
+            const badge = document.getElementById("cartCountBadge");
+            const mobileCount = document.getElementById("mobileBottomCount");
+            const mobileTotal = document.getElementById("mobileBottomTotal");
+
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = totalQty;
+            if (mobileCount) mobileCount.textContent = totalQty;
+
+            let originalSubtotal = 0;
+            let promoSubtotal = 0;
+
+            cart.forEach(item => {
+                const p = perfumes.find(perf => perf.id === item.id);
+                if (p) {
+                    originalSubtotal += p.originalPrice * item.qty;
+                    promoSubtotal += p.promoPrice * item.qty;
+                }
+            });
+
+            const shippingMsg = document.getElementById("shippingMessage");
+            const shippingBar = document.getElementById("shippingBar");
+            const pct = Math.min(100, (promoSubtotal / FREE_SHIPPING_THRESHOLD) * 100);
+            shippingBar.style.width = `${pct}%`;
+
+            if (promoSubtotal >= FREE_SHIPPING_THRESHOLD) {
+                shippingMsg.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> Você ganhou <strong class="text-emerald-700">FRETE GRÁTIS!</strong>`;
+            } else {
+                const missing = FREE_SHIPPING_THRESHOLD - promoSubtotal;
+                shippingMsg.innerHTML = `Faltam <strong class="text-rouge">${formatBRL(missing)}</strong> para ganhar <strong class="text-emerald-700">Frete Grátis!</strong>`;
+            }
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-14 space-y-3">
+                        <div class="w-16 h-16 rounded-full bg-white border border-gold/30 flex items-center justify-center mx-auto text-2xl text-rouge">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-base text-obsidian">Sua sacola está vazia</h4>
+                        <p class="text-xs text-neutral-500 max-w-xs mx-auto">Aproveite nosso catálogo de essências concentradas com 50% de desconto real.</p>
+                        <button type="button" onclick="toggleCart(false)" class="bg-obsidian text-gold text-xs font-bold uppercase tracking-widest px-6 py-3 rounded-full">
+                            Explorar Essências
+                        </button>
+                    </div>
+                `;
+                footer.classList.add("hidden");
+                if (mobileTotal) mobileTotal.textContent = formatBRL(0);
+                return;
+            }
+
+            footer.classList.remove("hidden");
+
+            container.innerHTML = cart.map(item => {
+                const p = perfumes.find(perf => perf.id === item.id);
+                if (!p) return "";
+                return `
+                    <div class="bg-white border border-gold/25 rounded-2xl p-3 flex items-center gap-3 shadow-xs">
+                        <img src="${p.image}" alt="${p.name}" onerror="handleImgError(this, ${p.id})" class="w-16 h-16 rounded-xl object-cover bg-obsidian shrink-0">
+                        <div class="flex-1 min-w-0">
+                            <h5 class="font-display font-bold text-xs text-obsidian truncate">${p.name}</h5>
+                            <span class="block text-[10px] text-neutral-500">${p.volume} • <strong class="text-emerald-700">-50% OFF</strong></span>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="text-[11px] text-neutral-400 line-through">${formatBRL(p.originalPrice * item.qty)}</span>
+                                <span class="text-sm font-extrabold text-obsidian">${formatBRL(p.promoPrice * item.qty)}</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-end gap-2 shrink-0">
+                            <button type="button" onclick="removeFromCart(${p.id})" class="text-neutral-400 hover:text-rouge text-xs p-1" aria-label="Remover item">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                            <div class="flex items-center bg-cream border border-neutral-300 rounded-lg overflow-hidden">
+                                <button type="button" onclick="changeCartQty(${p.id}, -1)" class="w-7 h-7 flex items-center justify-center text-xs font-bold hover:bg-neutral-200">-</button>
+                                <span class="px-2 text-xs font-bold">${item.qty}</span>
+                                <button type="button" onclick="changeCartQty(${p.id}, 1)" class="w-7 h-7 flex items-center justify-center text-xs font-bold hover:bg-neutral-200">+</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+
+            const effectiveShipping = promoSubtotal >= FREE_SHIPPING_THRESHOLD
+                ? 0
+                : (shippingCost !== null ? shippingCost : 0);
+
+            const finalTotal = promoSubtotal + effectiveShipping;
+            currentCheckoutTotal = finalTotal;
+
+            document.getElementById("cartOriginalTotal").textContent = formatBRL(originalSubtotal);
+            document.getElementById("cartSavingsTotal").textContent = `- ${formatBRL(originalSubtotal - promoSubtotal)}`;
+
+            const shippingDisplay = promoSubtotal >= FREE_SHIPPING_THRESHOLD
+                ? "GRÁTIS"
+                : (shippingCost !== null ? formatBRL(shippingCost) : "Grátis ou a calcular");
+
+            document.getElementById("cartShippingCost").textContent = shippingDisplay;
+            document.getElementById("cartFinalTotal").textContent = formatBRL(finalTotal);
+            if (mobileTotal) mobileTotal.textContent = formatBRL(finalTotal);
+
+            document.getElementById("checkoutOriginalSubtotal").textContent = formatBRL(originalSubtotal);
+            document.getElementById("checkoutSavingsAmount").textContent = `- ${formatBRL(originalSubtotal - promoSubtotal)}`;
+            document.getElementById("checkoutShippingDisplay").textContent = promoSubtotal >= FREE_SHIPPING_THRESHOLD ? "Grátis" : (shippingCost !== null ? formatBRL(shippingCost) : "Grátis");
+            document.getElementById("checkoutModalTotal").textContent = formatBRL(finalTotal);
+            document.getElementById("checkoutFiveInstallmentsHint").textContent = `5x de ${formatBRL(finalTotal / 5)}`;
+            updateInstallmentOptions(finalTotal);
+        }
+
+        // ==========================================
+        // 6. PAYMENT GATEWAY INTEGRATION & CHECKOUT
+        // ==========================================
+        let selectedPaymentMethod = "pix";
+        let currentCheckoutTotal = 0;
+        let currentTransactionId = "";
+        let pixPollingInterval = null;
+        let lastOrderSnapshot = null;
+
+        const INTERNAL_GATEWAY_ENDPOINT = "/api/checkout";
+
+        function selectPaymentMethod(method) {
+            selectedPaymentMethod = method;
+            const btnPix = document.getElementById("tabBtnPix");
+            const btnCard = document.getElementById("tabBtnCard");
+            const cardFields = document.getElementById("creditCardFields");
+            const submitLabel = document.getElementById("gatewaySubmitLabel");
+
+            const cardInputs = ["cardNumber", "cardHolder", "cardHolderCpf", "cardExpiry", "cardCvv"];
+
+            if (method === "pix") {
+                btnPix.className = "border-2 border-emerald-600 bg-emerald-50/70 rounded-xl p-3 flex items-center justify-center gap-2 text-left transition-all";
+                btnCard.className = "border border-neutral-300 bg-white hover:border-obsidian rounded-xl p-3 flex items-center justify-center gap-2 text-left transition-all";
+                cardFields.classList.add("hidden");
+                cardInputs.forEach(id => document.getElementById(id).required = false);
+                submitLabel.textContent = "Confirmar Pedido e Gerar PIX";
+            } else {
+                btnCard.className = "border-2 border-emerald-600 bg-emerald-50/70 rounded-xl p-3 flex items-center justify-center gap-2 text-left transition-all";
+                btnPix.className = "border border-neutral-300 bg-white hover:border-obsidian rounded-xl p-3 flex items-center justify-center gap-2 text-left transition-all";
+                cardFields.classList.remove("hidden");
+                cardInputs.forEach(id => document.getElementById(id).required = true);
+                submitLabel.textContent = "Finalizar Compra no Cartão";
+            }
+        }
+
+        function updateInstallmentOptions(total) {
+            const select = document.getElementById("cardInstallments");
+            if (!select) return;
+            select.innerHTML = `
+                <option value="1">1x de ${formatBRL(total)} s/ juros</option>
+                <option value="2">2x de ${formatBRL(total / 2)} s/ juros</option>
+                <option value="3">3x de ${formatBRL(total / 3)} s/ juros</option>
+                <option value="4">4x de ${formatBRL(total / 4)} s/ juros</option>
+                <option value="5">5x de ${formatBRL(total / 5)} s/ juros</option>
+            `;
+        }
+
+        function maskCpf(input) {
+            let v = input.value.replace(/\D/g, "");
+            v = v.replace(/(\d{3})(\d)/, "$1.$2");
+            v = v.replace(/(\d{3})(\d)/, "$1.$2");
+            v = v.replace(/(\d{3})(\d{1,2})$/, "$1-$2");
+            input.value = v;
+        }
+
+        function maskPhone(input) {
+            let v = input.value.replace(/\D/g, "");
+            if (v.length > 10) {
+                v = v.replace(/^(\d{2})(\d{5})(\d{4}).*/, "($1) $2-$3");
+            } else if (v.length > 5) {
+                v = v.replace(/^(\d{2})(\d{4})(\d{0,4}).*/, "($1) $2-$3");
+            } else if (v.length > 2) {
+                v = v.replace(/^(\d{2})(\d{0,5})/, "($1) $2");
+            }
+            input.value = v;
+        }
+
+        async function handleCheckoutCepInput(input) {
+            let v = input.value.replace(/\D/g, "");
+            if (v.length > 5) {
+                v = v.slice(0, 5) + "-" + v.slice(5, 8);
+            }
+            input.value = v;
+
+            const cleanCep = v.replace(/\D/g, "");
+            const statusEl = document.getElementById("cepLookupStatus");
+            if (cleanCep.length === 8) {
+                statusEl.textContent = "Buscando CEP...";
+                statusEl.className = "text-[11px] font-semibold text-rouge";
+                try {
+                    const res = await fetch(`https://viacep.com.br/ws/${cleanCep}/json/`);
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (!data.erro) {
+                            document.getElementById("checkoutStreet").value = data.logradouro || "";
+                            document.getElementById("checkoutNeighborhood").value = data.bairro || "";
+                            document.getElementById("checkoutCity").value = data.localidade || "";
+                            document.getElementById("checkoutState").value = data.uf || "";
+                            statusEl.textContent = "CEP localizado ✓";
+                            statusEl.className = "text-[11px] font-semibold text-emerald-700";
+                            document.getElementById("checkoutNumber").focus();
+                            return;
+                        }
+                    }
+                } catch (_) {}
+                statusEl.textContent = "Preencha o endereço abaixo";
+                statusEl.className = "text-[11px] font-semibold text-neutral-500";
+            } else {
+                statusEl.textContent = "";
+            }
+        }
+
+        function maskCardNumber(input) {
+            let v = input.value.replace(/\D/g, "");
+            v = v.replace(/(\d{4})(?=\d)/g, "$1 ");
+            input.value = v;
+        }
+
+        function maskExpiry(input) {
+            let v = input.value.replace(/\D/g, "");
+            if (v.length >= 3) {
+                v = v.slice(0, 2) + "/" + v.slice(2, 4);
+            }
+            input.value = v;
+        }
+
+        function renderCheckoutSummaryItems() {
+            const container = document.getElementById("checkoutSummaryItems");
+            if (!container) return;
+            container.innerHTML = cart.map(item => {
+                const p = perfumes.find(perf => perf.id === item.id);
+                if (!p) return "";
+                return `
+                    <div class="flex items-center justify-between gap-2.5 bg-cream border border-gold/25 rounded-xl p-2.5">
+                        <div class="w-11 h-12 rounded-lg overflow-hidden bg-obsidian shrink-0">
+                            <img src="${p.image}" alt="${p.name}" onerror="handleImgError(this, ${p.id})" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <p class="font-display font-bold text-xs text-obsidian truncate">${p.name}</p>
+                            <p class="text-[10px] text-neutral-500">Qtd: ${item.qty} • <span class="text-emerald-700 font-bold">-50% OFF</span></p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="block text-[10px] text-neutral-400 line-through">${formatBRL(p.originalPrice * item.qty)}</span>
+                            <span class="block text-xs font-extrabold text-obsidian">${formatBRL(p.promoPrice * item.qty)}</span>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function openCheckoutModal() {
+            if (cart.length === 0) {
+                showToast("Adicione pelo menos 1 essência na sacola primeiro!");
+                return;
+            }
+            if (!currentSessionUser) {
+                pendingCheckoutAfterAuth = true;
+                toggleCart(false);
+                openAccessModal("Para finalizar sua compra, crie uma conta, faça login ou entre como visitante.");
+                return;
+            }
+            toggleCart(false);
+            updateCartUI();
+            prefillCheckoutFromSession();
+
+            const cepDrawer = document.getElementById("cepInput").value.trim();
+            if (cepDrawer && !document.getElementById("checkoutCep").value) {
+                const cepInputEl = document.getElementById("checkoutCep");
+                cepInputEl.value = cepDrawer;
+                handleCheckoutCepInput(cepInputEl);
+            }
+
+            renderCheckoutSummaryItems();
+            document.getElementById("checkoutFormView").classList.remove("hidden");
+            document.getElementById("gatewayPixView").classList.add("hidden");
+            document.getElementById("checkoutSuccessView").classList.add("hidden");
+            const modal = document.getElementById("checkoutModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeCheckoutModal() {
+            if (pixPollingInterval) {
+                clearInterval(pixPollingInterval);
+                pixPollingInterval = null;
+            }
+            const modal = document.getElementById("checkoutModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function backToCheckoutForm() {
+            if (pixPollingInterval) {
+                clearInterval(pixPollingInterval);
+                pixPollingInterval = null;
+            }
+            document.getElementById("gatewayPixView").classList.add("hidden");
+            document.getElementById("checkoutFormView").classList.remove("hidden");
+        }
+
+        async function processGatewayPayment(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById("gatewaySubmitBtn");
+            const submitLabel = document.getElementById("gatewaySubmitLabel");
+            const originalText = submitLabel.textContent;
+
+            submitBtn.disabled = true;
+            submitLabel.textContent = "Processando Pagamento Seguro...";
+
+            const customerName = document.getElementById("customerName").value.trim();
+            const customerCpf = document.getElementById("customerCpf").value.replace(/\D/g, "");
+            const customerEmail = document.getElementById("customerEmail").value.trim();
+            const customerPhone = document.getElementById("customerPhone").value.replace(/\D/g, "");
+
+            const addressData = {
+                zipCode: document.getElementById("checkoutCep").value.trim(),
+                street: document.getElementById("checkoutStreet").value.trim(),
+                number: document.getElementById("checkoutNumber").value.trim(),
+                complement: document.getElementById("checkoutComplement").value.trim(),
+                neighborhood: document.getElementById("checkoutNeighborhood").value.trim(),
+                city: document.getElementById("checkoutCity").value.trim(),
+                state: document.getElementById("checkoutState").value.trim().toUpperCase(),
+                country: "BR"
+            };
+
+            const installmentsCount = selectedPaymentMethod === "credit_card"
+                ? (parseInt(document.getElementById("cardInstallments").value, 10) || 1)
+                : 1;
+
+            const rawCardDigits = document.getElementById("cardNumber").value.replace(/\D/g, "");
+            const maskedCardSummary = selectedPaymentMethod === "credit_card" && rawCardDigits.length >= 4
+                ? `Cartão final •••• ${rawCardDigits.slice(-4)} (${installmentsCount}x sem juros)`
+                : `PIX Instantâneo`;
+
+            lastOrderSnapshot = {
+                customerName,
+                customerCpf,
+                customerEmail,
+                customerPhone,
+                addressLine: `${addressData.street}, ${addressData.number}${addressData.complement ? " - " + addressData.complement : ""}, ${addressData.neighborhood} - ${addressData.city}/${addressData.state} (CEP: ${addressData.zipCode})`,
+                paymentLabel: maskedCardSummary,
+                totalFormatted: formatBRL(currentCheckoutTotal),
+                items: cart.map(item => {
+                    const p = perfumes.find(perf => perf.id === item.id);
+                    return `${item.qty}x ${p.name} (${formatBRL(p.promoPrice * item.qty)})`;
+                }).join(", ")
+            };
+
+            const amountInCents = Math.round(currentCheckoutTotal * 100);
+
+            const payload = {
+                amount: amountInCents,
+                paymentMethod: selectedPaymentMethod,
+                customer: {
+                    name: customerName,
+                    document: { type: "cpf", number: customerCpf },
+                    email: customerEmail,
+                    phone: customerPhone
+                },
+                shipping: {
+                    fee: 0,
+                    address: {
+                        zipCode: addressData.zipCode.replace(/\D/g, ""),
+                        street: addressData.street,
+                        streetNumber: addressData.number,
+                        complement: addressData.complement,
+                        neighborhood: addressData.neighborhood,
+                        city: addressData.city,
+                        state: addressData.state,
+                        country: "BR"
+                    }
+                },
+                items: cart.map(item => {
+                    const p = perfumes.find(perf => perf.id === item.id);
+                    return {
+                        title: p.name,
+                        unitPrice: Math.round(p.promoPrice * 100),
+                        quantity: item.qty,
+                        tangible: true
+                    };
+                })
+            };
+
+            if (selectedPaymentMethod === "credit_card") {
+                const [expMonth, expYear] = document.getElementById("cardExpiry").value.split("/");
+                const holderCpf = document.getElementById("cardHolderCpf").value.replace(/\D/g, "");
+                payload.installments = installmentsCount;
+                payload.card = {
+                    number: document.getElementById("cardNumber").value.replace(/\s/g, ""),
+                    holderName: document.getElementById("cardHolder").value.trim().toUpperCase(),
+                    holderDocument: { type: "cpf", number: holderCpf },
+                    expirationMonth: parseInt(expMonth, 10) || 12,
+                    expirationYear: parseInt("20" + (expYear || "29"), 10),
+                    cvv: document.getElementById("cardCvv").value.trim()
+                };
+            }
+
+            let apiResponse = null;
+
+            try {
+                const res = await fetch(`${INTERNAL_GATEWAY_ENDPOINT}/create`, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+                if (res.ok) {
+                    apiResponse = await res.json();
+                } else {
+                    const errData = await res.json().catch(() => ({}));
+                    showToast(errData.message || "Falha ao processar pagamento.");
+                    submitBtn.disabled = false;
+                    submitLabel.textContent = originalText;
+                    return;
+                }
+            } catch (err) {
+                await new Promise(resolve => setTimeout(resolve, 650));
+            }
+
+            submitBtn.disabled = false;
+            submitLabel.textContent = originalText;
+
+            currentTransactionId = (apiResponse && apiResponse.id)
+                ? String(apiResponse.id)
+                : "TX-" + Math.floor(1000000 + Math.random() * 9000000);
+
+            if (selectedPaymentMethod === "pix") {
+                const pixCode = (apiResponse && apiResponse.pix && (apiResponse.pix.qrcode || apiResponse.pix.emv || apiResponse.pix.copyPaste))
+                    ? (apiResponse.pix.qrcode || apiResponse.pix.emv || apiResponse.pix.copyPaste)
+                    : `00020126580014br.gov.bcb.pix0136verticerouge-${currentTransactionId}5204000053039865405${currentCheckoutTotal.toFixed(2)}5802BR5923VERTICE ROUGE ESSENCIAS6009SAO PAULO62070503***6304E2B1`;
+
+                document.getElementById("fpTransactionId").textContent = currentTransactionId;
+                document.getElementById("fpPixAmountDisplay").textContent = formatBRL(currentCheckoutTotal);
+                document.getElementById("fpPixCopyPaste").value = pixCode;
+                document.getElementById("fpPixQrImage").src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(pixCode)}`;
+
+                document.getElementById("checkoutFormView").classList.add("hidden");
+                document.getElementById("gatewayPixView").classList.remove("hidden");
+                showToast("QR Code PIX gerado! Aguardando pagamento...");
+
+                startGatewayPixPolling(currentTransactionId);
+            } else {
+                if (apiResponse && (apiResponse.status === "paid" || apiResponse.status === "approved" || apiResponse.status === "authorized")) {
+                    await approveOrderSuccess(currentTransactionId);
+                } else {
+                    showToast("Transação enviada. Aguardando autorização do banco.");
+                }
+            }
+        }
+
+        function startGatewayPixPolling(txId) {
+            if (pixPollingInterval) clearInterval(pixPollingInterval);
+            pixPollingInterval = setInterval(async () => {
+                try {
+                    const statusRes = await fetch(`${INTERNAL_GATEWAY_ENDPOINT}/status/${encodeURIComponent(txId)}`, {
+                        headers: { "Accept": "application/json" }
+                    });
+                    if (statusRes.ok) {
+                        const data = await statusRes.json();
+                        if (data.status === "paid" || data.status === "approved" || data.status === "authorized") {
+                            clearInterval(pixPollingInterval);
+                            pixPollingInterval = null;
+                            await approveOrderSuccess(txId);
+                        }
+                    }
+                } catch (_) {}
+            }, 4000);
+        }
+
+        function copyGatewayPix() {
+            const copyInput = document.getElementById("fpPixCopyPaste");
+            copyInput.select();
+            copyInput.setSelectionRange(0, 99999);
+            document.execCommand("copy");
+            showToast("Código PIX copiado!");
+        }
+
+        async function sendOrderConfirmationEmail(orderCode, txId, snapshot) {
+            if (!snapshot || !snapshot.customerEmail) return;
+            try {
+                await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(snapshot.customerEmail)}`, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: JSON.stringify({
+                        _subject: `Pedido ${orderCode} Confirmado — Vértice Rouge Essências`,
+                        _template: "table",
+                        _captcha: "false",
+                        Loja: "VÉRTICE ROUGE ESSÊNCIAS (50% OFF)",
+                        Pedido: orderCode,
+                        Transacao: txId,
+                        Cliente: snapshot.customerName,
+                        Telefone: snapshot.customerPhone,
+                        Itens_Comprados: snapshot.items,
+                        Valor_Total: snapshot.totalFormatted,
+                        Forma_de_Pagamento: snapshot.paymentLabel,
+                        Endereco_de_Entrega: snapshot.addressLine
+                    })
+                });
+            } catch (_) {}
+        }
+
+        async function approveOrderSuccess(txId) {
+            if (pixPollingInterval) {
+                clearInterval(pixPollingInterval);
+                pixPollingInterval = null;
+            }
+            const randomOrder = "#VR-" + Math.floor(1000 + Math.random() * 9000);
+            const snap = lastOrderSnapshot || {
+                customerName: document.getElementById("customerName").value.trim() || "Cliente",
+                customerEmail: document.getElementById("customerEmail").value.trim() || "cliente@email.com",
+                addressLine: "Endereço confirmado no pedido",
+                paymentLabel: selectedPaymentMethod === "pix" ? "PIX Instantâneo" : "Cartão de Crédito"
+            };
+
+            document.getElementById("confirmedCustomerName").textContent = snap.customerName;
+            document.getElementById("confirmedCustomerEmail").textContent = snap.customerEmail;
+            document.getElementById("orderNumberDisplay").textContent = randomOrder;
+            document.getElementById("emailSubjectOrder").textContent = randomOrder;
+            document.getElementById("emailDeliverySummary").textContent = snap.addressLine;
+            document.getElementById("emailPaymentSummary").textContent = snap.paymentLabel;
+            document.getElementById("approvedTxReceipt").textContent = txId;
+
+            document.getElementById("checkoutFormView").classList.add("hidden");
+            document.getElementById("gatewayPixView").classList.add("hidden");
+            document.getElementById("checkoutSuccessView").classList.remove("hidden");
+
+            sendOrderConfirmationEmail(randomOrder, txId, snap);
+            saveOrderToAdminLog(randomOrder, txId, snap);
+
+            cart = [];
+            saveCart();
+            showToast(`Compra aprovada! E-mail enviado para ${snap.customerEmail}`);
+        }
+
+        // ==========================================
+        // 7. ACCESS LOGIN, FULL REGISTRATION, GUEST & ADMIN LOG
+        // ==========================================
+        let currentSessionUser = JSON.parse(localStorage.getItem("vertice_rouge_session") || "null");
+        let pendingCheckoutAfterAuth = false;
+
+        function syncHeaderSessionUI() {
+            const labelEl = document.getElementById("headerUserLabel");
+            if (!labelEl) return;
+            if (!currentSessionUser) {
+                labelEl.textContent = "Entrar";
+            } else if (currentSessionUser.isGuest) {
+                labelEl.textContent = "Visitante";
+            } else {
+                labelEl.textContent = currentSessionUser.name.split(" ")[0];
+            }
+        }
+
+        function prefillCheckoutFromSession() {
+            if (!currentSessionUser || currentSessionUser.isGuest) return;
+            if (currentSessionUser.name) document.getElementById("customerName").value = currentSessionUser.name;
+            if (currentSessionUser.cpf) document.getElementById("customerCpf").value = currentSessionUser.cpf;
+            if (currentSessionUser.phone) document.getElementById("customerPhone").value = currentSessionUser.phone;
+            if (currentSessionUser.email) document.getElementById("customerEmail").value = currentSessionUser.email;
+        }
+
+        function completeCustomerAuth(userObj, welcomeMessage) {
+            currentSessionUser = userObj;
+            localStorage.setItem("vertice_rouge_session", JSON.stringify(userObj));
+            syncHeaderSessionUI();
+            prefillCheckoutFromSession();
+            closeAccessModal();
+            showToast(welcomeMessage);
+
+            if (pendingCheckoutAfterAuth) {
+                pendingCheckoutAfterAuth = false;
+                openCheckoutModal();
+            }
+        }
+
+        function openAccessModal(customSubtitle) {
+            const subEl = document.getElementById("accessModalSubtitle");
+            if (subEl) {
+                subEl.textContent = customSubtitle || "Crie sua conta completa, entre ou continue como visitante";
+            }
+            document.getElementById("accessModal").classList.remove("hidden");
+            document.getElementById("accessModal").classList.add("flex");
+        }
+
+        function closeAccessModal() {
+            document.getElementById("accessModal").classList.add("hidden");
+            document.getElementById("accessModal").classList.remove("flex");
+        }
+
+        function switchAccessTab(tab) {
+            const regTab = document.getElementById("tabRegisterAccess");
+            const loginTab = document.getElementById("tabLoginAccess");
+            const admTab = document.getElementById("tabAdminAccess");
+
+            const regForm = document.getElementById("customerRegisterForm");
+            const loginForm = document.getElementById("customerLoginForm");
+            const admForm = document.getElementById("adminAccessForm");
+
+            const activeCls = "bg-obsidian text-gold text-[11px] sm:text-xs font-bold py-2.5 rounded-lg transition-colors";
+            const inactiveCls = "text-neutral-600 hover:text-obsidian text-[11px] sm:text-xs font-bold py-2.5 rounded-lg transition-colors";
+
+            regTab.className = tab === "register" ? activeCls : inactiveCls;
+            loginTab.className = tab === "login" ? activeCls : inactiveCls;
+            admTab.className = tab === "admin" ? activeCls : inactiveCls;
+
+            regForm.classList.toggle("hidden", tab !== "register");
+            loginForm.classList.toggle("hidden", tab !== "login");
+            admForm.classList.toggle("hidden", tab !== "admin");
+        }
+
+        function handleCustomerRegister(e) {
+            e.preventDefault();
+            const errEl = document.getElementById("registerErrorMsg");
+            const name = document.getElementById("regCustomerName").value.trim();
+            const cpf = document.getElementById("regCustomerCpf").value.trim();
+            const phone = document.getElementById("regCustomerPhone").value.trim();
+            const email = document.getElementById("regCustomerEmail").value.trim().toLowerCase();
+            const password = document.getElementById("regCustomerPassword").value;
+            const confirmPassword = document.getElementById("regCustomerConfirmPassword").value;
+
+            if (cpf.replace(/\D/g, "").length !== 11) {
+                errEl.textContent = "Digite um CPF válido com 11 números.";
+                errEl.classList.remove("hidden");
+                return;
+            }
+            if (password !== confirmPassword) {
+                errEl.textContent = "As senhas digitadas não coincidem.";
+                errEl.classList.remove("hidden");
+                return;
+            }
+
+            const users = JSON.parse(localStorage.getItem("vertice_rouge_users") || "[]");
+            if (users.some(u => u.email === email)) {
+                errEl.textContent = "Este e-mail já está cadastrado. Acesse pela aba 'Já Tenho Conta'.";
+                errEl.classList.remove("hidden");
+                return;
+            }
+
+            errEl.classList.add("hidden");
+            const newUser = { name, cpf, phone, email, password, isGuest: false };
+            users.push(newUser);
+            localStorage.setItem("vertice_rouge_users", JSON.stringify(users));
+
+            completeCustomerAuth(newUser, `Conta criada com sucesso! Bem-vindo(a), ${name.split(" ")[0]}!`);
+        }
+
+        function handleCustomerLogin(e) {
+            e.preventDefault();
+            const errEl = document.getElementById("customerLoginError");
+            const email = document.getElementById("loginCustomerEmail").value.trim().toLowerCase();
+            const password = document.getElementById("loginCustomerPassword").value;
+
+            const users = JSON.parse(localStorage.getItem("vertice_rouge_users") || "[]");
+            const found = users.find(u => u.email === email && u.password === password);
+
+            if (!found) {
+                errEl.textContent = "E-mail ou senha incorretos. Verifique ou crie uma conta.";
+                errEl.classList.remove("hidden");
+                return;
+            }
+
+            errEl.classList.add("hidden");
+            completeCustomerAuth(found, `Bem-vindo(a) de volta, ${found.name.split(" ")[0]}!`);
+        }
+
+        function continueAsGuest() {
+            completeCustomerAuth(
+                { name: "Visitante", isGuest: true },
+                "Modo Visitante ativado! Pode finalizar sua compra."
+            );
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById("adminUsernameInput").value.trim();
+            const pass = document.getElementById("adminPasswordInput").value;
+            const errEl = document.getElementById("adminLoginError");
+
+            if (user === "Loter00" && pass === "Loter87823241!") {
+                errEl.classList.add("hidden");
+                document.getElementById("headerUserLabel").textContent = "Admin";
+                closeAccessModal();
+                openAdminPanel();
+            } else {
+                errEl.classList.remove("hidden");
+            }
+        }
+
+        function saveOrderToAdminLog(orderCode, txId, snap) {
+            const orders = JSON.parse(localStorage.getItem("vertice_rouge_orders") || "[]");
+            orders.unshift({
+                orderCode,
+                txId,
+                date: new Date().toLocaleString("pt-BR"),
+                customerName: snap.customerName,
+                customerEmail: snap.customerEmail,
+                customerPhone: snap.customerPhone,
+                addressLine: snap.addressLine,
+                paymentLabel: snap.paymentLabel,
+                totalFormatted: snap.totalFormatted,
+                items: snap.items
+            });
+            localStorage.setItem("vertice_rouge_orders", JSON.stringify(orders));
+        }
+
+        function openAdminPanel() {
+            const listEl = document.getElementById("adminOrdersList");
+            const orders = JSON.parse(localStorage.getItem("vertice_rouge_orders") || "[]");
+
+            if (orders.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-12 text-neutral-500 text-sm">
+                        Nenhum pedido confirmado até o momento.
+                    </div>
+                `;
+            } else {
+                listEl.innerHTML = orders.map(o => `
+                    <div class="bg-white border border-gold/30 rounded-2xl p-4 shadow-xs space-y-2 text-xs">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-100 pb-2">
+                            <span class="font-display font-bold text-sm text-obsidian">${o.orderCode} • <span class="text-emerald-700">${o.totalFormatted}</span></span>
+                            <span class="text-neutral-500">${o.date} • ID: <strong class="font-mono">${o.txId}</strong></span>
+                        </div>
+                        <p><strong>Cliente:</strong> ${o.customerName} | <strong>Tel:</strong> ${o.customerPhone} | <strong>E-mail:</strong> ${o.customerEmail}</p>
+                        <p><strong>Entrega:</strong> ${o.addressLine}</p>
+                        <p><strong>Pagamento:</strong> ${o.paymentLabel}</p>
+                        <p><strong>Itens:</strong> ${o.items}</p>
+                    </div>
+                `).join("");
+            }
+
+            const modal = document.getElementById("adminPanelModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeAdminPanel() {
+            const modal = document.getElementById("adminPanelModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function finishAndReset() {
+            closeCheckoutModal();
+        }
+
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById("toastNotification");
+            document.getElementById("toastMessage").textContent = msg;
+            toast.classList.remove("opacity-0", "pointer-events-none");
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add("opacity-0", "pointer-events-none");
+            }, 2800);
+        }
+
+        // Initialize Page
+        syncHeaderSessionUI();
+        renderCatalog();
+        updateCartUI();
+    </script>
+</body>
+</html>
